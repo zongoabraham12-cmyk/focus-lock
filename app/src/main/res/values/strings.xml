@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">FocusLock</string>
+    <string name="accessibility_service_description">FocusLock utilise le service d\'accessibilité uniquement pour détecter l\'ouverture des applications que vous avez choisi de bloquer et afficher l\'écran de verrouillage.</string>
+    <string name="device_admin_description">Protège FocusLock contre la désinstallation ou l\'arrêt forcé pendant qu\'une session de blocage est active.</string>
+    <string name="device_admin_disable_warning">Attention : désactiver la protection permettrait de contourner vos blocages en cours.</string>
+</resources>
